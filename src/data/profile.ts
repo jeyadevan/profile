@@ -14,9 +14,8 @@ export const profile = {
   // Shown on the site only when showPhone is true (keeps it out of public scrapers by default).
   phone: '+91 8095226410',
   showPhone: false,
-  // TODO: replace with your real profile URLs.
-  linkedin: 'https://www.linkedin.com/in/your-linkedin-id',
-  github: 'https://github.com/your-github-id',
+  linkedin: 'https://www.linkedin.com/in/jeyadevan-sankaralingam-d3v3l0p3r',
+  github: 'https://github.com/jeyadevan',
   // Drop your résumé PDF at public/resume.pdf
   resumeUrl: '/resume.pdf',
   availability: 'Open to architecture consulting & senior leadership roles',
